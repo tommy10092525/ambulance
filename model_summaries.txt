@@ -1,0 +1,189 @@
+Dispatch model (no Prefecture FE)
+
+Call:
+lm(formula = Dispatch ~ Over65Ratio + Population + Year, data = df)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-88852 -10174  -1501  10618 153082 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -64973.723  32256.541  -2.014    0.046 *  
+Over65Ratio 101415.212  95966.729   1.057    0.292    
+Population      61.868      1.122  55.143  < 2e-16 ***
+Year4        22536.132   5430.293   4.150 5.83e-05 ***
+Year5        31761.106   5443.279   5.835 3.75e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 26300 on 136 degrees of freedom
+Multiple R-squared:  0.9772,	Adjusted R-squared:  0.9766 
+F-statistic:  1459 on 4 and 136 DF,  p-value: < 2.2e-16
+
+
+Dispatch model (with Prefecture FE)
+
+Call:
+lm(formula = Dispatch ~ Over65Ratio + Population + Year + Prefecture, 
+    data = df)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-50131  -7243  -1117   8887  27046 
+
+Coefficients:
+                     Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         1920091.9  1233767.4   1.556  0.12315    
+Over65Ratio        -9767933.0  1315277.6  -7.427 6.10e-11 ***
+Population              123.3      145.7   0.846  0.39965    
+Year4                 46557.1     4319.4  10.779  < 2e-16 ***
+Year5                 79835.9     6888.0  11.591  < 2e-16 ***
+Prefecture愛媛県    1261222.6   876423.0   1.439  0.15360    
+Prefecture茨城県     803231.0   663061.7   1.211  0.22891    
+Prefecture岡山県     916781.6   803726.0   1.141  0.25704    
+Prefecture沖縄県     236976.6   887203.7   0.267  0.79000    
+Prefecture岩手県    1324961.2   893086.6   1.484  0.14142    
+Prefecture岐阜県     925552.3   790911.7   1.170  0.24500    
+Prefecture宮崎県    1222420.7   914413.7   1.337  0.18465    
+Prefecture宮城県     701138.8   748917.3   0.936  0.35167    
+Prefecture京都府     771165.4   707368.0   1.090  0.27854    
+Prefecture熊本県    1057726.8   821097.6   1.288  0.20098    
+Prefecture群馬県     907188.5   796293.7   1.139  0.25762    
+Prefecture広島県     766401.1   675902.6   1.134  0.25985    
+Prefecture香川県    1131151.3   934252.2   1.211  0.22916    
+Prefecture高知県    1523260.7   962729.7   1.582  0.11710    
+Prefecture佐賀県    1045589.8   956241.8   1.093  0.27712    
+Prefecture埼玉県     204657.1    29954.7   6.832 9.61e-10 ***
+Prefecture三重県     900934.1   822250.2   1.096  0.27614    
+Prefecture山形県    1351334.9   912829.1   1.480  0.14226    
+Prefecture山口県    1385946.4   872569.6   1.588  0.11571    
+Prefecture山梨県    1058959.5   955873.3   1.108  0.27088    
+Prefecture滋賀県     553988.7   882540.5   0.628  0.53178    
+Prefecture鹿児島県  1204205.0   840335.0   1.433  0.15532    
+Prefecture秋田県    1737187.6   921552.6   1.885  0.06265 .  
+Prefecture新潟県    1159398.0   754941.7   1.536  0.12811    
+Prefecture神奈川県   -32794.2   253995.9  -0.129  0.89756    
+Prefecture青森県    1341669.9   889324.2   1.509  0.13489    
+Prefecture静岡県     776140.1   554620.0   1.399  0.16513    
+Prefecture石川県     905288.4   913590.5   0.991  0.32438    
+Prefecture千葉県     364014.3   173193.7   2.102  0.03837 *  
+Prefecture大阪府     293358.1   197677.9   1.484  0.14130    
+Prefecture大分県    1279270.7   905219.4   1.413  0.16104    
+Prefecture長崎県    1265189.0   879779.9   1.438  0.15388    
+Prefecture長野県    1067834.0   776528.3   1.375  0.17250    
+Prefecture鳥取県    1229751.5   988968.7   1.243  0.21692    
+Prefecture島根県    1381884.0   968298.7   1.427  0.15700    
+Prefecture東京都    -616489.1   944078.7  -0.653  0.51542    
+Prefecture徳島県    1408380.4   960978.8   1.466  0.14625    
+Prefecture栃木県     815541.3   799467.7   1.020  0.31041    
+Prefecture奈良県    1125019.0   880171.1   1.278  0.20447    
+Prefecture富山県    1180663.2   920661.1   1.282  0.20299    
+Prefecture福井県    1032438.7   963580.7   1.071  0.28683    
+Prefecture福岡県     457957.0   338589.9   1.353  0.17959    
+Prefecture福島県    1101757.2   809200.3   1.362  0.17674    
+Prefecture兵庫県     593369.5   294192.4   2.017  0.04668 *  
+Prefecture北海道     896016.6   328828.8   2.725  0.00773 ** 
+Prefecture和歌山県  1298398.8   934589.6   1.389  0.16818    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 14690 on 90 degrees of freedom
+Multiple R-squared:  0.9953,	Adjusted R-squared:  0.9927 
+F-statistic:   381 on 50 and 90 DF,  p-value: < 2.2e-16
+
+
+Conveyed model (no Prefecture FE)
+
+Call:
+lm(formula = Conveyed ~ Over65Ratio + Population + Year, data = df)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-62890  -7649   -940   7559 131348 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -4.446e+04  2.517e+04  -1.766 0.079597 .  
+Over65Ratio  7.428e+04  7.488e+04   0.992 0.322961    
+Population   5.175e+01  8.755e-01  59.112  < 2e-16 ***
+Year4        1.587e+04  4.237e+03   3.745 0.000265 ***
+Year5        2.535e+04  4.247e+03   5.968 1.97e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 20520 on 136 degrees of freedom
+Multiple R-squared:  0.9802,	Adjusted R-squared:  0.9796 
+F-statistic:  1681 on 4 and 136 DF,  p-value: < 2.2e-16
+
+
+Conveyed model (with Prefecture FE)
+
+Call:
+lm(formula = Conveyed ~ Over65Ratio + Population + Year + Prefecture, 
+    data = df)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-33027  -4983    351   5581  29434 
+
+Coefficients:
+                     Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         1362883.1   923496.5   1.476  0.14349    
+Over65Ratio        -7722802.6   984508.3  -7.844 8.52e-12 ***
+Population              123.9      109.1   1.136  0.25897    
+Year4                 35125.1     3233.1  10.864  < 2e-16 ***
+Year5                 63905.0     5155.8  12.395  < 2e-16 ***
+Prefecture愛媛県    1127840.6   656017.9   1.719  0.08901 .  
+Prefecture茨城県     729494.5   496313.3   1.470  0.14510    
+Prefecture岡山県     843517.1   601603.0   1.402  0.16432    
+Prefecture沖縄県     309883.1   664087.5   0.467  0.64189    
+Prefecture岩手県    1179105.1   668490.9   1.764  0.08115 .  
+Prefecture岐阜県     849680.7   592011.2   1.435  0.15468    
+Prefecture宮崎県    1097865.9   684454.6   1.604  0.11222    
+Prefecture宮城県     659596.4   560577.7   1.177  0.24244    
+Prefecture京都府     711256.1   529477.3   1.343  0.18255    
+Prefecture熊本県     956558.3   614605.9   1.556  0.12313    
+Prefecture群馬県     831110.9   596039.8   1.394  0.16663    
+Prefecture広島県     698666.7   505924.9   1.381  0.17071    
+Prefecture香川県    1030596.2   699304.1   1.474  0.14404    
+Prefecture高知県    1347211.4   720620.0   1.870  0.06480 .  
+Prefecture佐賀県     966426.8   715763.7   1.350  0.18034    
+Prefecture埼玉県     139564.3    22421.6   6.225 1.50e-08 ***
+Prefecture三重県     834357.4   615468.7   1.356  0.17860    
+Prefecture山形県    1202961.7   683268.6   1.761  0.08170 .  
+Prefecture山口県    1222589.9   653133.6   1.872  0.06447 .  
+Prefecture山梨県     977634.1   715487.9   1.366  0.17522    
+Prefecture滋賀県     565402.1   660597.0   0.856  0.39433    
+Prefecture鹿児島県  1075937.9   629005.4   1.711  0.09061 .  
+Prefecture秋田県    1510431.1   689798.2   2.190  0.03113 *  
+Prefecture新潟県    1026839.5   565087.1   1.817  0.07252 .  
+Prefecture神奈川県   -86126.9   190120.4  -0.453  0.65163    
+Prefecture青森県    1190846.0   665674.7   1.789  0.07699 .  
+Prefecture静岡県     693030.9   415142.8   1.669  0.09852 .  
+Prefecture石川県     847564.3   683838.5   1.239  0.21841    
+Prefecture千葉県     294864.8   129638.5   2.275  0.02531 *  
+Prefecture大阪府     189360.8   147965.4   1.280  0.20392    
+Prefecture大分県    1143735.1   677572.5   1.688  0.09488 .  
+Prefecture長崎県    1128491.9   658530.6   1.714  0.09004 .  
+Prefecture長野県     961865.8   581245.0   1.655  0.10144    
+Prefecture鳥取県    1117832.3   740260.4   1.510  0.13453    
+Prefecture島根県    1235713.7   724788.5   1.705  0.09166 .  
+Prefecture東京都    -665981.6   706659.4  -0.942  0.34849    
+Prefecture徳島県    1254905.8   719309.4   1.745  0.08447 .  
+Prefecture栃木県     756712.3   598415.6   1.265  0.20931    
+Prefecture奈良県    1019416.6   658823.4   1.547  0.12529    
+Prefecture富山県    1069531.6   689130.9   1.552  0.12417    
+Prefecture福井県     956432.5   721257.0   1.326  0.18817    
+Prefecture福岡県     409308.4   253440.4   1.615  0.10981    
+Prefecture福島県     989390.1   605700.5   1.633  0.10587    
+Prefecture兵庫県     503550.3   220208.2   2.287  0.02456 *  
+Prefecture北海道     751396.6   246134.1   3.053  0.00298 ** 
+Prefecture和歌山県  1165161.4   699556.7   1.666  0.09928 .  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 11000 on 90 degrees of freedom
+Multiple R-squared:  0.9962,	Adjusted R-squared:  0.9941 
+F-statistic:   476 on 50 and 90 DF,  p-value: < 2.2e-16
+
